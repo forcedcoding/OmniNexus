@@ -103,7 +103,7 @@ const generateAIResponse = async (thread, aiContext, conversationHistory, thread
   
   const aiResponseData = await groqService.generateResponse({
     messages: conversationHistory,
-    model: "llama3-8b-8192",
+    model: process.env.GROQ_MODEL_NAME || "llama-3.3-70b-versatile",
     maxTokens: getContextAwareTokenLimit(aiContext),
     temperature: getContextAwareTemperature(aiContext),
     systemPrompt: systemPrompt,
@@ -444,7 +444,7 @@ const summarizeThread = async (req, res) => {
           content: `Please summarize the following educational discussion thread titled "${thread.title}":\n\n${context}`,
         }
       ],
-      model: "llama3-8b-8192",
+      model: process.env.GROQ_MODEL_NAME || "llama-3.3-70b-versatile",
       maxTokens: 500,
       temperature: 0.7,
       systemPrompt: "You are PeerGenius AI, a helpful educational assistant. Create a concise, well-structured summary of the conversation that highlights key learning points, questions discussed, and important insights. Format your response as bullet points for easy reading.",

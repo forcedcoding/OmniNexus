@@ -79,7 +79,7 @@ class GroqService {
   async generateResponse(options) {
     const {
       messages,
-      model = 'llama3-8b-8192',
+      model = 'llama-3.3-70b-versatile',
       maxTokens = 400,
       temperature = 0.7,
       systemPrompt,

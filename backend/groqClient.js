@@ -4,11 +4,11 @@ const axios = require("axios");
 
 // AI Model configurations
 const AI_MODELS = {
-  GENERAL: "llama3-8b-8192",
-  TUTORING: "llama3-70b-8192",
-  CONTENT_GENERATION: "llama3-8b-8192",
-  CODE_REVIEW: "llama3-70b-8192",
-  MATH_SOLVING: "llama3-70b-8192"
+  GENERAL: "llama-3.3-70b-versatile",
+  TUTORING: "llama-3.3-70b-versatile",
+  CONTENT_GENERATION: "llama-3.3-70b-versatile",
+  CODE_REVIEW: "llama-3.3-70b-versatile",
+  MATH_SOLVING: "llama-3.3-70b-versatile"
 };
 
 // System prompts for different AI capabilities

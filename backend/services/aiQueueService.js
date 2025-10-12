@@ -223,7 +223,7 @@ class AIQueueService {
       sender: 'ai-assistant',
       senderEmail: 'ai@peergenius.ai',
       aiMetadata: {
-        model: aiResponseData.model || 'llama3-8b-8192',
+        model: aiResponseData.model || 'llama-3.3-70b-versatile',
         tokens: aiResponseData.usage?.total_tokens || 0,
         decisionReason: aiDecision.context.reason,
         behaviorMode: aiDecision.context.behaviorMode,
