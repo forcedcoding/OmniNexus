@@ -1,4 +1,4 @@
-# 🎯 PeerGenius - 10 Essential Interview Bullet Points
+# 🎯 Omni Nexus - 10 Essential Interview Bullet Points
 
 > **Purpose**: Feed these to your AI interview assistant for real-time answer generation
 
@@ -398,7 +398,7 @@ GitHub Push → GitHub Actions →
 ## 🎯 QUICK INTERVIEW ANSWERS
 
 **"Tell me about your project in 30 seconds"**:
-*"I built PeerGenius, a real-time collaborative learning platform combining peer study groups with context-aware AI tutoring. Built on MERN stack with Socket.IO for real-time features and Groq's LLaMA model for AI. The most interesting technical challenge was building an AI decision engine that knows when to respond in group vs solo mode, avoiding spam while maximizing helpfulness. Currently handles 100+ concurrent users on a single server, architected to scale horizontally with Redis pub/sub."*
+*"I built Omni Nexus, a real-time collaborative learning platform combining peer study groups with context-aware AI tutoring. Built on MERN stack with Socket.IO for real-time features and Groq's LLaMA model for AI. The most interesting technical challenge was building an AI decision engine that knows when to respond in group vs solo mode, avoiding spam while maximizing helpfulness. Currently handles 100+ concurrent users on a single server, architected to scale horizontally with Redis pub/sub."*
 
 **"What's your biggest technical achievement"**:
 *"Building the context-aware AI decision engine. In solo mode, AI responds to everything like a personal tutor. In groups, it only responds to explicit mentions or educational questions, using regex patterns to filter out casual chat. This dropped AI response rate from 90% to 15% in groups while maintaining high user satisfaction. The challenge was balancing helpfulness with non-intrusiveness."*

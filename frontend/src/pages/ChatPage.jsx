@@ -198,7 +198,7 @@ export default function ChatPage() {
               </div>
               <div>
                 <h1 className="text-xl font-bold bg-gradient-to-r from-slate-900 to-slate-600 bg-clip-text text-transparent">
-                  PeerGenius
+                  Omni Nexus
                 </h1>
                 <p className="text-xs text-slate-500">AI-Powered Learning</p>
               </div>
@@ -627,7 +627,7 @@ export default function ChatPage() {
                 </div>
 
                 <h1 className="text-5xl font-bold bg-gradient-to-r from-slate-900 via-blue-900 to-purple-900 bg-clip-text text-transparent mb-6">
-                  Welcome to PeerGenius
+                  Welcome to Omni Nexus
                 </h1>
 
                 <p className="text-xl text-slate-600 leading-relaxed mb-12">

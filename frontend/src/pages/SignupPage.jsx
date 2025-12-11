@@ -25,7 +25,7 @@ function SignupPage() {
               <span className="text-white font-bold text-xl">🧠</span>
             </div>
             <h1 className="text-2xl font-bold bg-gradient-to-r from-slate-900 to-slate-600 bg-clip-text text-transparent">
-              PeerGenius
+              Omni Nexus
             </h1>
           </Link>
           <h2 className="text-2xl font-bold text-slate-900 mb-2">Get started today</h2>

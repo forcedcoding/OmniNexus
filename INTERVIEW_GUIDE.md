@@ -1,8 +1,8 @@
-# 🎤 PeerGenius - Complete Interview Guide
+# 🎤 Omni Nexus - Complete Interview Guide
 
 ## 📋 The Elevator Pitch (30 seconds)
 
-*"I built PeerGenius, an AI-powered real-time collaborative learning platform that connects students for peer-to-peer study sessions with an intelligent AI tutor. Think of it as Discord meets ChatGPT, specifically designed for education. Students can create study groups, discuss topics in real-time, and get instant AI assistance that understands context and adapts its responses based on whether you're studying alone or in a group."*
+*"I built Omni Nexus, an AI-powered real-time collaborative learning platform that connects students for peer-to-peer study sessions with an intelligent AI tutor. Think of it as Discord meets ChatGPT, specifically designed for education. Students can create study groups, discuss topics in real-time, and get instant AI assistance that understands context and adapts its responses based on whether you're studying alone or in a group."*
 
 ---
 
@@ -17,7 +17,7 @@
 - **Static Learning Resources**: Textbooks and videos can't answer follow-up questions or adapt to individual learning pace
 
 **My Solution:**
-PeerGenius combines three critical elements:
+Omni Nexus combines three critical elements:
 1. **Peer Collaboration**: Real-time chat for students to learn together
 2. **AI Assistance**: Context-aware AI tutor available 24/7
 3. **Organized Threads**: Topic-based discussions that persist and can be referenced later
@@ -769,7 +769,7 @@ class GroqService {
 
 ```javascript
 function generateSystemPrompt(thread, context) {
-  const basePrompt = `You are PeerGenius AI, an educational assistant helping students learn.`;
+  const basePrompt = `You are Omni Nexus AI, an educational assistant helping students learn.`;
 
   // Solo mode: More conversational, encouraging
   if (context.mode === 'personal_tutor') {
@@ -1049,7 +1049,7 @@ async function generateAndBroadcastAIResponse(threadId, userMessage, context) {
   io.to(`thread:${threadId}`).emit('message:new', {
     ...aiMessage.toObject(),
     sender: {
-      displayName: 'PeerGenius AI',
+      displayName: 'Omni Nexus AI',
       photoURL: '/ai-avatar.png'
     }
   });
@@ -1293,7 +1293,7 @@ const conversationContext = history.reverse().map(msg => ({
 "You are an AI assistant. Answer questions."
 
 // Good prompt (specific, contextual)
-`You are PeerGenius AI, an educational tutor specializing in ${thread.category}.
+`You are Omni Nexus AI, an educational tutor specializing in ${thread.category}.
 You're helping ${participantCount} students discuss "${thread.title}".
 
 Guidelines:
@@ -1427,8 +1427,8 @@ const mongoClient = new MongoClient(MONGO_URI, {
 });
 
 // Sharding strategy (for >1M users)
-sh.shardCollection('peergenius.threads', { _id: 'hashed' });
-sh.shardCollection('peergenius.messages', { threadId: 'hashed' });
+sh.shardCollection('omninexus.threads', { _id: 'hashed' });
+sh.shardCollection('omninexus.messages', { threadId: 'hashed' });
 ```
 
 ---
@@ -1841,7 +1841,7 @@ res.json(thread);     // Response sent immediately
 
 ## 🎬 CONCLUSION: YOUR ELEVATOR PITCH
 
-*"PeerGenius is a full-stack real-time collaborative learning platform I built from scratch. It combines peer-to-peer study groups with AI tutoring, built on the MERN stack with Socket.IO for real-time features and Groq's LLaMA model for AI assistance.*
+*"Omni Nexus is a full-stack real-time collaborative learning platform I built from scratch. It combines peer-to-peer study groups with AI tutoring, built on the MERN stack with Socket.IO for real-time features and Groq's LLaMA model for AI assistance.*
 
 *The most interesting technical challenge was building a context-aware AI decision engine that knows when to respond in group vs solo mode, avoiding spam while maximizing helpfulness.*
 

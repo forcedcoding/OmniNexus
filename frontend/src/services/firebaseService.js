@@ -217,13 +217,12 @@ export const exportUserData = async () => {
     });
     const threads = await threadsResponse.json();
 
-    // Get user settings from localStorage
-    const settings = {
-      theme: localStorage.getItem('peergenius-theme') || 'light',
-      language: localStorage.getItem('peergenius-language') || 'en',
-      notifications: JSON.parse(localStorage.getItem('peergenius-notifications') || '{}'),
-      preferences: JSON.parse(localStorage.getItem('peergenius-preferences') || '{}')
-    };
+      const settings = {
+        theme: localStorage.getItem('omninexus-theme') || 'light',
+        language: localStorage.getItem('omninexus-language') || 'en',
+        notifications: JSON.parse(localStorage.getItem('omninexus-notifications') || '{}'),
+        preferences: JSON.parse(localStorage.getItem('omninexus-preferences') || '{}')
+      };
 
     const exportData = {
       exportDate: new Date().toISOString(),
@@ -248,7 +247,7 @@ export const exportUserData = async () => {
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
     a.href = url;
-    a.download = `peergenius-data-${new Date().toISOString().split('T')[0]}.json`;
+      a.download = `omninexus-data-${new Date().toISOString().split('T')[0]}.json`;
     document.body.appendChild(a);
     a.click();
     document.body.removeChild(a);
@@ -264,28 +263,28 @@ export const exportUserData = async () => {
 // User Settings Management
 export const getUserSettings = () => {
   return {
-    theme: localStorage.getItem('peergenius-theme') || 'light',
-    language: localStorage.getItem('peergenius-language') || 'en',
-    notifications: JSON.parse(localStorage.getItem('peergenius-notifications') || JSON.stringify({
-      email: true,
-      push: false,
-      threadUpdates: true,
-      aiResponses: true,
-      mentions: true
-    })),
-    preferences: JSON.parse(localStorage.getItem('peergenius-preferences') || JSON.stringify({
-      autoSave: true,
-      compactMode: false
-    }))
+      theme: localStorage.getItem('omninexus-theme') || 'light',
+      language: localStorage.getItem('omninexus-language') || 'en',
+      notifications: JSON.parse(localStorage.getItem('omninexus-notifications') || JSON.stringify({
+        email: true,
+        push: false,
+        threadUpdates: true,
+        aiResponses: true,
+        mentions: true
+      })),
+      preferences: JSON.parse(localStorage.getItem('omninexus-preferences') || JSON.stringify({
+        autoSave: true,
+        compactMode: false
+      }))
   };
 };
 
 export const saveUserSettings = (settings) => {
   try {
-    localStorage.setItem('peergenius-theme', settings.theme);
-    localStorage.setItem('peergenius-language', settings.language);
-    localStorage.setItem('peergenius-notifications', JSON.stringify(settings.notifications));
-    localStorage.setItem('peergenius-preferences', JSON.stringify(settings.preferences));
+      localStorage.setItem('omninexus-theme', settings.theme);
+      localStorage.setItem('omninexus-language', settings.language);
+      localStorage.setItem('omninexus-notifications', JSON.stringify(settings.notifications));
+      localStorage.setItem('omninexus-preferences', JSON.stringify(settings.preferences));
     
     // Dispatch custom event for theme changes
     if (settings.theme) {

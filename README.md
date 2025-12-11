@@ -1,8 +1,8 @@
-# 🧠 PeerGenius
+# 🧠 Omni Nexus
 
 **AI-Powered Student Collaboration Platform**
 
-PeerGenius is a modern, real-time collaborative learning platform that combines the power of AI with peer-to-peer interaction to enhance student learning experiences.
+Omni Nexus is a modern, real-time collaborative learning platform that combines the power of AI with peer-to-peer interaction to enhance student learning experiences.
 
 
 ## ✨ Features
@@ -58,7 +58,7 @@ PeerGenius is a modern, real-time collaborative learning platform that combines 
 ## 📁 Project Structure
 
 ```
-peerGenius/
+omniNexus/
 ├── 📂 frontend/                 # React Vite Frontend
 │   ├── 📂 src/
 │   │   ├── 📂 components/       # Reusable UI components
@@ -93,8 +93,8 @@ peerGenius/
 
 ### **1. Clone the Repository**
 ```bash
-git clone https://github.com/SanchayGawande/PeerGenius.git
-cd PeerGenius
+git clone https://github.com/SanchayGawande/OmniNexus.git
+cd OmniNexus
 ```
 
 ### **2. Backend Setup**
@@ -175,7 +175,7 @@ npm start        # Start production server
 
 ## 🧪 AI Response Logic
 
-PeerGenius features intelligent AI response logic that adapts to different conversation contexts:
+Omni Nexus features intelligent AI response logic that adapts to different conversation contexts:
 
 ### **Solo Mode (1 participant)**
 - AI responds to **everything**
@@ -250,5 +250,5 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 If you have any questions or need help, please:
 - 📧 Email: sanchaygawande191@gmail.com
-- 🐛 Issues: [GitHub Issues](https://github.com/SanchayGawande/PeerGenius/issues)
-- 💬 Discussions: [GitHub Discussions](https://github.com/SanchayGawande/PeerGenius/discussions)
+- 🐛 Issues: [GitHub Issues](https://github.com/SanchayGawande/OmniNexus/issues)
+- 💬 Discussions: [GitHub Discussions](https://github.com/SanchayGawande/OmniNexus/discussions)

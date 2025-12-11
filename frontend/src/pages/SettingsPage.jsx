@@ -173,7 +173,7 @@ const SettingsPage = () => {
         {/* Page Title */}
         <div className="mb-8">
           <h1 className="text-3xl font-bold text-slate-900 dark:text-slate-100 mb-2">Settings</h1>
-          <p className="text-slate-600 dark:text-slate-400">Customize your PeerGenius experience</p>
+          <p className="text-slate-600 dark:text-slate-400">Customize your Omni Nexus experience</p>
         </div>
 
         <div className="space-y-8">
@@ -265,7 +265,7 @@ const SettingsPage = () => {
                 <span>🎨</span>
                 <span>Appearance</span>
               </h2>
-              <p className="text-slate-600 dark:text-slate-400 mt-1">Customize how PeerGenius looks</p>
+              <p className="text-slate-600 dark:text-slate-400 mt-1">Customize how Omni Nexus looks</p>
             </div>
 
             <div className="px-8 py-6">

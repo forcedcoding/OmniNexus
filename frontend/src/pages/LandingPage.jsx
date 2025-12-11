@@ -44,7 +44,7 @@ export default function LandingPage() {
               <span className="text-white font-bold text-xl">🧠</span>
             </div>
             <h1 className="text-2xl font-bold bg-gradient-to-r from-slate-900 to-slate-600 bg-clip-text text-transparent">
-              PeerGenius
+              Omni Nexus
             </h1>
           </div>
           
@@ -192,7 +192,7 @@ export default function LandingPage() {
             Ready to Transform Your Learning?
           </h3>
           <p className="text-lg text-slate-600 mb-8 max-w-2xl mx-auto">
-            Join thousands of students already using PeerGenius to enhance their academic discussions with AI-powered insights.
+            Join thousands of students already using Omni Nexus to enhance their academic discussions with AI-powered insights.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center space-y-4 sm:space-y-0 sm:space-x-6">
             <button
@@ -227,11 +227,11 @@ export default function LandingPage() {
               <span className="text-white font-bold">🧠</span>
             </div>
             <span className="text-lg font-bold bg-gradient-to-r from-slate-900 to-slate-600 bg-clip-text text-transparent">
-              PeerGenius
+              Omni Nexus
             </span>
           </div>
           <p className="text-slate-500 text-sm">
-            © 2024 PeerGenius. Empowering collaborative learning with AI.
+            © 2024 Omni Nexus. Empowering collaborative learning with AI.
           </p>
         </div>
       </footer>

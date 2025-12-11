@@ -114,7 +114,7 @@ app.use("/api/ai/assist", intelligentAssistanceRoutes);
 app.use("/api/analytics", analyticsRoutes);
 
 // Health check endpoint
-app.get('/health', (req, res) => {
+app.get('/api/health', (req, res) => {
   res.json({ 
     status: 'ok', 
     timestamp: new Date().toISOString(),
@@ -411,7 +411,7 @@ const connectDB = async (retryCount = 0) => {
   const retryDelay = Math.min(1000 * Math.pow(2, retryCount), 30000); // Exponential backoff, max 30s
 
   try {
-    const mongoURI = process.env.MONGO_URI || "mongodb://localhost:27017/peergenius";
+    const mongoURI = process.env.MONGO_URI || "mongodb://localhost:27017/omninexus";
     
     await mongoose.connect(mongoURI, {
       bufferCommands: false,
@@ -455,7 +455,7 @@ const startServer = async () => {
     
     const PORT = process.env.PORT || 5051;
     server.listen(PORT, () => {
-      console.log(`🚀 PeerGenius server running on localhost:${PORT}`);
+      console.log(`🚀 Omni Nexus server running on localhost:${PORT}`);
       console.log(`⚡ Socket.IO ready for real-time communication`);
       console.log(`🔒 Security: Helmet, CORS, Rate limiting active`);
       console.log(`📊 Environment: ${process.env.NODE_ENV || 'development'}`);

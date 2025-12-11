@@ -9,7 +9,7 @@ export default defineConfig({
     proxy: {
       // proxy all /api calls to your backend
       "/api": {
-        target: process.env.VITE_API_URL || "http://localhost:5050",
+        target: process.env.VITE_API_URL || "http://localhost:5000",
         changeOrigin: true,
         secure: false,
       },

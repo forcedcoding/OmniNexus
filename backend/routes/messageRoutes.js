@@ -36,6 +36,7 @@ router.get("/stats", verifyToken, getMessageStats);
 router.get("/:threadId", verifyToken, validateObjectId('threadId'), getMessages);
 router.post("/:threadId", verifyToken, validateCreateMessage, messageLimiter, postMessage);
 router.post("/:threadId/summarize", verifyToken, validateObjectId('threadId'), aiLimiter, summarizeThread);
+router.get("/:threadId/summarize", verifyToken, validateObjectId('threadId'), aiLimiter, summarizeThread);
 router.post("/:messageId/react", verifyToken, validateObjectId('messageId'), addReaction);
 router.post("/:threadId/upload", verifyToken, validateObjectId('threadId'), upload.array('files', 5), uploadFiles);
 router.get("/:messageId/download/:fileName", verifyToken, validateObjectId('messageId'), downloadFile);
